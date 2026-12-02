@@ -1,4 +1,4 @@
-# 「11月25日」最高速度20.5M/S，2026年V2ray节点/Clash节点/SSR节点/Singbox节点/Shadowrocket节点每天更新免费节点订阅链接  更新时间 2026-11-25 17:18:49
+# 「12月2日」最高速度19.4M/S，2026年Singbox节点/Shadowrocket节点/V2ray节点/Clash节点/SSR节点每天更新免费节点订阅链接  更新时间 2026-12-02 10:17:03
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://fanqiangclash.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://fanqiangclash.github.io/uploads/2026/11/0-20261125.yaml
-- https://fanqiangclash.github.io/uploads/2026/11/1-20261125.yaml
-- https://fanqiangclash.github.io/uploads/2026/11/2-20261125.yaml
-- https://fanqiangclash.github.io/uploads/2026/11/3-20261125.yaml
-- https://fanqiangclash.github.io/uploads/2026/11/4-20261125.yaml
+- https://fanqiangclash.github.io/uploads/2026/12/0-20261202.yaml
+- https://fanqiangclash.github.io/uploads/2026/12/1-20261202.yaml
+- https://fanqiangclash.github.io/uploads/2026/12/2-20261202.yaml
+- https://fanqiangclash.github.io/uploads/2026/12/3-20261202.yaml
+- https://fanqiangclash.github.io/uploads/2026/12/4-20261202.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://fanqiangclash.github.io/uploads/2026/11/0-20261125.txt
-- https://fanqiangclash.github.io/uploads/2026/11/1-20261125.txt
-- https://fanqiangclash.github.io/uploads/2026/11/2-20261125.txt
-- https://fanqiangclash.github.io/uploads/2026/11/3-20261125.txt
-- https://fanqiangclash.github.io/uploads/2026/11/4-20261125.txt
+- https://fanqiangclash.github.io/uploads/2026/12/0-20261202.txt
+- https://fanqiangclash.github.io/uploads/2026/12/1-20261202.txt
+- https://fanqiangclash.github.io/uploads/2026/12/2-20261202.txt
+- https://fanqiangclash.github.io/uploads/2026/12/3-20261202.txt
+- https://fanqiangclash.github.io/uploads/2026/12/4-20261202.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://fanqiangclash.github.io/uploads/2026/11/20261125.json
+- https://fanqiangclash.github.io/uploads/2026/12/20261202.json
 
 ## 更多Clash节点订阅 ：
 
